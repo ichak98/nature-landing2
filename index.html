@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дикая природа — Земля наш общий дом</title>
+    <meta name="description" content="Лендинг о дикой природе: леса, вода, животные и заповедники России.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+    <div class="container nav">
+        <a class="logo" href="#">🌿 Дикая природа</a>
+        <nav>
+            <ul class="nav__links" id="navLinks">
+                <li><a class="nav__link" href="#about">О природе</a></li>
+                <li><a class="nav__link" href="#places">Заповедники</a></li>
+                <li><a class="nav__link" href="#stats">Цифры</a></li>
+                <li><a class="nav__link" href="#help">Как помочь</a></li>
+            </ul>
+        </nav>
+        <button class="burger" id="burger" aria-label="Открыть меню">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container">
+            <span class="hero__badge">Земля — наш общий дом</span>
+            <h1 class="hero__title">Природа не нуждается в нас. <span>Мы нуждаемся в природе.</span></h1>
+            <p class="hero__text">Один лес, одна река, одно утреннее пение птиц — всё это хрупко и прекрасно. Узнай, чем живёт дикая природа и как помочь ей уже сегодня.</p>
+            <div class="hero__buttons">
+                <a class="btn btn--primary" href="#help">Как помочь</a>
+                <a class="btn btn--ghost" href="#about">Узнать больше</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-head reveal">
+                <p class="section-head__tag">почему это важно</p>
+                <h2 class="section-head__title">Природа — это не «где-то там». Это здесь</h2>
+                <p class="section-head__text">Каждый вдох, глоток воды и тарелка еды начинаются с природы. Когда она страдает — страдаем и мы. Хорошая новость: всё ещё можно изменить.</p>
+            </div>
+            <div class="cards">
+                <article class="card reveal">
+                    <div class="card__icon">🌲</div>
+                    <h3 class="card__title">Леса</h3>
+                    <p class="card__text">Лёгкие планеты. Одно взрослое дерево выделяет кислород на суточную потребность человека и держит влагу в почве.</p>
+                </article>
+                <article class="card reveal">
+                    <div class="card__icon">💧</div>
+                    <h3 class="card__title">Вода</h3>
+                    <p class="card__text">Чистые реки и озёра — дом для тысяч видов и источник питьевой воды. Всё, что попадает в воду, рано или поздно возвращается к нам.</p>
+                </article>
+                <article class="card reveal">
+                    <div class="card__icon">🦉</div>
+                    <h3 class="card__title">Животные</h3>
+                    <p class="card__text">Каждый вид — звено в цепи. Исчезает одно звено — рассыпается вся экосистема, от опылителей до хищников.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section--accent" id="places">
+        <div class="container">
+            <div class="section-head reveal">
+                <p class="section-head__tag">где природа живёт своей жизнью</p>
+                <h2 class="section-head__title">Заповедники России</h2>
+            </div>
+            <div class="grid">
+                <figure class="place reveal">
+                    <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=60" alt="Тайга" loading="lazy">
+                    <figcaption>
+                        <h3>Тайга</h3>
+                        <p>Самый большой лес на планете — от Скандинавии до Тихого океана.</p>
+                    </figcaption>
+                </figure>
+                <figure class="place reveal">
+                    <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=60" alt="Алтай" loading="lazy">
+                    <figcaption>
+                        <h3>Алтай</h3>
+                        <p>Горные хребты, бирюзовые озёра и редкие виды — снежный барс, аргали.</p>
+                    </figcaption>
+                </figure>
+                <figure class="place reveal">
+                    <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=60" alt="Тундра" loading="lazy">
+                    <figcaption>
+                        <h3>Тундра</h3>
+                        <p>Кажется пустой, но это родной дом оленей, песцов и сотен видов птиц.</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="stats">
+        <div class="container">
+            <div class="section-head reveal">
+                <p class="section-head__tag">просто цифры</p>
+                <h2 class="section-head__title">Что стоит за словами «охрана природы»</h2>
+            </div>
+            <div class="stats">
+                <div class="stat reveal">
+                    <div class="stat__number" data-target="110">0</div>
+                    <p class="stat__label">заповедников и национальных парков работают в России</p>
+                </div>
+                <div class="stat reveal">
+                    <div class="stat__number" data-target="45">0</div>
+                    <p class="stat__label">процентов лесов планеты уже вырублено или изменено человеком</p>
+                </div>
+                <div class="stat reveal">
+                    <div class="stat__number" data-target="12000">0</div>
+                    <p class="stat__label">видов животных и растений нуждаются в особой охране</p>
+                </div>
+            </div>
+            <p class="stats-note">* Ориентировочные величины для наглядности — по данным открытых природоохранных источников.</p>
+        </div>
+    </section>
+
+    <section class="section section--accent" id="help">
+        <div class="container">
+            <div class="section-head reveal">
+                <p class="section-head__tag">с чего начать</p>
+                <h2 class="section-head__title">Помочь можно за пять минут</h2>
+            </div>
+            <ol class="steps">
+                <li class="step reveal">
+                    <span class="step__num">01</span>
+                    <div>
+                        <h3>Сортируй отходы</h3>
+                        <p>Даже одна коробка макулатуры в месяц — это минус одно спиленное дерево в год.</p>
+                    </div>
+                </li>
+                <li class="step reveal">
+                    <span class="step__num">02</span>
+                    <div>
+                        <h3>Съезди в заповедник</h3>
+                        <p>Экотуризм — это взнос в охрану природы: билеты и экскурсии финансируют работу инспекторов.</p>
+                    </div>
+                </li>
+                <li class="step reveal">
+                    <span class="step__num">03</span>
+                    <div>
+                        <h3>Расскажи другим</h3>
+                        <p>Поделись этим сайтом. Одна пересланная ссылка работает лучше сотни лекций.</p>
+                    </div>
+                </li>
+            </ol>
+            <div class="cta reveal">
+                <a class="btn btn--primary btn--big" href="https://example.org" target="_blank" rel="noopener">Поддержать заповедники 🌍</a>
+                <p class="cta__note">Кнопка-заглушка: подключи сюда ссылку на любой экологический фонд.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer__inner">
+        <span>🌿 Дикая природа — учебный лендинг</span>
+        <span>Сделано с любовью к планете. Фото — Unsplash.</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
